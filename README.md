@@ -2,7 +2,7 @@
 
 Official website source for AliLauncher, created by AliHashemYT.
 
-Minecraft Java on unusual hardware. This is a lightweight, static GitHub Pages site for AliLauncher, created by AliHashemYT. It does not bundle Minecraft game files, launcher packages, or proprietary assets. The site is a static GitHub Pages project site. Its development status was reviewed 21 November 2026; no launcher download is public, and no launcher package or Minecraft files are included.
+Minecraft Java on unusual hardware. This is a lightweight, static GitHub Pages site for AliLauncher, created by AliHashemYT. It does not bundle Minecraft game files, launcher packages, or proprietary assets. The site is a static GitHub Pages project site. Its development status was reviewed 18 December 2026. AliLauncher 2.83 beta details are published, but no public launcher download is currently accessible. No launcher package or Minecraft files are included.
 
 ## Local preview
 
